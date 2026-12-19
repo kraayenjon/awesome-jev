@@ -544,6 +544,7 @@ Official numbers are vendor-reported; these community efforts measure for themse
 - [Smoking-history extraction benchmark](https://github.com/vclic/smoking-extraction-benchmark) - 1,000 synthetic notes: Jev vs OpenAI structured outputs on accuracy, cost, and latency.
 - [Jev Playground](https://github.com/hegargarcia/jev-playground) - Benchmarks Jev against Luna, Haiku, and Gemini at choosing validated legal moves in explicit-state games.
 - [jev-research-eval](https://github.com/jgridifier/jev-research-eval) - Reproducible eval harness plus field note for Jev Ultrafast research-browser tasks.
+- [JevOss](https://github.com/mertkayacs/jevoss) - Sends labelled Choice, Score and Noul requests to any `/v1/systemone` server, scores accuracy and calibration on 16 suites, runs five probes that should leave the answer unchanged, and compares two runs with paired bootstrap intervals.
 
 ## Research and open models
 
